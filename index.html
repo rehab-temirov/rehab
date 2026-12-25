@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Центр мобильной реабилитации доктора Темирова — Москва и МО</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-dark: #093256;
+            --accent: #00a896;
+            --accent-hover: #008b7c;
+            --bg-light: #f4f8fb;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --border: #e2e8f0;
+            --shadow: 0 10px 25px rgba(15, 76, 129, 0.08);
+            --radius: 14px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.02em;
+        }
+
+        .logo-sub {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .phone-link {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--primary);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #f0f6fc 0%, #e6f4f1 100%);
+            padding: 64px 0 72px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 28px;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-bottom: 32px;
+        }
+
+        .hero-feat-item {
+            background: var(--white);
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .hero-card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .hero-card h3 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .hero-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 13px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--accent);
+        }
+
+        section {
+            padding: 68px 0;
+        }
+
+        .section-alt {
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 740px;
+            margin: 0 auto 48px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            font-weight: 800;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .step-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+        }
+
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 800;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            font-size: 1rem;
+        }
+
+        .step-card h3 {
+            color: var(--primary-dark);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .step-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+
+        .cards-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .card ul {
+            list-style: none;
+            margin: 16px 0 24px;
+        }
+
+        .card ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .price-box {
+            border-top: 1px solid var(--border);
+            padding-top: 18px;
+            margin-top: auto;
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .price-main {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin: 4px 0 14px;
+        }
+
+        .discount-pill {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 3px 10px;
+            border-radius: 50px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        .insoles-wrap {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .insoles-list {
+            list-style: none;
+            margin: 20px 0 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 20px;
+        }
+
+        .insoles-list li {
+            position: relative;
+            padding-left: 22px;
+            font-size: 0.95rem;
+        }
+
+        .insoles-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        .insoles-cta {
+            background: var(--bg-light);
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .review-card {
+            background: var(--white);
+            padding: 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-stars {
+            color: #f59e0b;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .review-tag {
+            display: inline-block;
+            background: var(--bg-light);
+            color: var(--primary);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+        }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .review-author {
+            border-top: 1px solid var(--border);
+            padding-top: 12px;
+            font-size: 0.9rem;
+        }
+
+        .review-author strong {
+            display: block;
+            color: var(--primary-dark);
+        }
+
+        .review-author span {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .team-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 18px;
+        }
+
+        .team-photo {
+            width: 104px;
+            height: 104px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top center;
+            border: 3px solid var(--accent);
+            flex-shrink: 0;
+            background-color: var(--white);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .team-avatar-placeholder {
+            width: 104px;
+            height: 104px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .team-role {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 4px;
+        }
+
+        .team-name {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.25;
+        }
+
+        .team-list {
+            list-style: none;
+        }
+
+        .team-list li {
+            margin-bottom: 8px;
+            padding-left: 18px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .team-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .calc-box {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 36px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .calc-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .calc-result {
+            background: var(--bg-light);
+            padding: 20px 24px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .calc-total {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        footer {
+            background: var(--primary-dark);
+            color: #cbd5e1;
+            padding: 48px 0 32px;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+
+        .footer-title {
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+
+        .disclaimer-footer {
+            border-top: 1px solid rgba(255,255,255,0.12);
+            padding-top: 20px;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid, .cards-3, .team-grid, .steps-grid, .calc-row, .footer-grid, .insoles-wrap, .insoles-list {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-inner">
+        <div class="logo">
+            <span class="logo-title">Служба выездной реабилитации</span>
+            <span class="logo-sub">Врачебный кураторский контроль • Москва и МО</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#process">Как проходит курс</a>
+            <a href="#directions">Направления</a>
+            <a href="#tariffs">Курсы и цены</a>
+            <a href="#insoles">Стельки</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#team">Команда</a>
+            <a href="#calc">Калькулятор</a>
+        </nav>
+        <div class="header-contacts">
+            <a href="tel:+79858164877" class="phone-link">+7 (985) 816-48-77</a>
+            <a href="https://t.me/TemirovRust" target="_blank" class="btn btn-primary">Написать в Telegram</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <span class="badge">Заведующий отделением стационарной реабилитации • Стаж 12 лет</span>
+            <h1>Комплексная реабилитация на дому под контролем врача ФРМР</h1>
+            <p>Восстановление после инсульта, эндопротезирования суставов, переломов и операций на позвоночнике. Сочетаем врачебную диагностику с хирургическим опытом и комбинированные занятия «ЛФК + массаж» у вас дома.</p>
+            <div class="hero-features">
+                <div class="hero-feat-item"><span class="dot"></span>Врачебный протокол по шкалам МКФ</div>
+                <div class="hero-feat-item"><span class="dot"></span>Аренда тренажёров на весь курс</div>
+                <div class="hero-feat-item"><span class="dot"></span>Комби-визиты «ЛФК + массаж» 80–90 мин</div>
+                <div class="hero-feat-item"><span class="dot"></span>Выезд в день обращения или на следующий день</div>
+            </div>
+            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                <a href="#tariffs" class="btn btn-primary">Выбрать программу курса</a>
+                <a href="https://t.me/TemirovRust" target="_blank" class="btn btn-outline">Консультация в Telegram (@TemirovRust)</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <h3>Вызвать врача на первичный осмотр</h3>
+            <p>Оценим реабилитационный потенциал, проведём мышечное тестирование и составим пошаговый план восстановления.</p>
+            <form id="heroForm" onsubmit="sendToTelegram(event, 'heroForm')">
+                <div class="form-group">
+                    <input type="text" id="heroName" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="heroPhone" placeholder="Телефон (+7 ...)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="heroAddress" placeholder="Район или город (Москва / МО)">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="heroProblem" placeholder="Диагноз или операция (например: инсульт, замена ТБС)">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Записаться на осмотр — 10 000 ₽</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section id="process" class="section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Как строится восстановление на дому</h2>
+            <p>Работаем по стандартам стационарной реабилитации без стресса от переездов и риска внутрибольничных инфекций.</p>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-num">1</div>
+                <h3>Врачебный аудит и осмотр</h3>
+                <p>Врач ФРМР изучает выписку и снимки, оценивает объём движений, мышечную силу и ставит измеримые цели по шкалам МКФ.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">2</div>
+                <h3>Индивидуальный протокол</h3>
+                <p>Составляется пошаговый план занятий и при необходимости подбирается оборудование (Artromot, вертикализатор) с доставкой на дом.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">3</div>
+                <h3>Комби-занятия на дому</h3>
+                <p>Специалист по ЛФК и медицинскому массажу проводит полноценные сеансы по 80–90 минут с ежедневным отчётом врачу-куратору.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">4</div>
+                <h3>Контроль и коррекция</h3>
+                <p>Каждую неделю врач оценивает динамику, корректирует нагрузку и обучает пациента и близких безопасному бытовому режиму.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="directions">
+    <div class="container">
+        <div class="section-header">
+            <h2>Основные направления реабилитации на дому</h2>
+            <p>Начинать восстановительные занятия оптимально сразу после выписки из стационара — каждая упущенная неделя снижает реабилитационный потенциал.</p>
+        </div>
+        <div class="cards-3">
+            <div class="card">
+                <div>
+                    <h3>Ортопедия и травматология</h3>
+                    <p>Безопасная разработка движений с учётом биомеханики операции и хирургических ограничений.</p>
+                    <ul>
+                        <li>Эндопротезирование тазобедренного и коленного суставов</li>
+                        <li>Перелом шейки бедра у пожилых пациентов</li>
+                        <li>Пластика крестообразных связок (ПКС) и менисков</li>
+                        <li>Восстановление после переломов и контрактур</li>
+                    </ul>
+                </div>
+                <a href="#calc" class="btn btn-outline">Рассчитать курс</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Неврологическая реабилитация</h3>
+                    <p>Поэтапное возвращение бытовой самостоятельности, равновесия и навыков ходьбы.</p>
+                    <ul>
+                        <li>Восстановление после ишемического и геморрагического инсульта</li>
+                        <li>Последствия черепно-мозговых травм (ЧМТ)</li>
+                        <li>Вертикализация лежачих пациентов</li>
+                        <li>Профилактика пролежней, тромбозов и контрактур</li>
+                    </ul>
+                </div>
+                <a href="#calc" class="btn btn-outline">Рассчитать курс</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Реабилитация позвоночника</h3>
+                    <p>Укрепление мышечного корсета, снятие болевого синдрома и возвращение к активной жизни.</p>
+                    <ul>
+                        <li>Состояние после удаления межпозвонковых грыж</li>
+                        <li>Стабилизирующие операции на позвоночнике</li>
+                        <li>Компрессионные переломы позвонков</li>
+                        <li>Хронические дорсопатии и мышечно-тонические синдромы</li>
+                    </ul>
+                </div>
+                <a href="#calc" class="btn btn-outline">Рассчитать курс</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tariffs" class="section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Комплексные пакеты реабилитации на дому</h2>
+            <p>В каждый курс включён первичный врачебный осмотр, разработка индивидуальной программы и комбинированные выезды специалиста (ЛФК + медицинский массаж).</p>
+        </div>
+        <div class="cards-3">
+            <div class="card">
+                <div>
+                    <h3>Вводный курс (7 дней)</h3>
+                    <p>Для запуска восстановления сразу после выписки и обучения родственников правилам ухода.</p>
+                    <ul>
+                        <li>Первичный выезд и осмотр врача-реабилитолога</li>
+                        <li>5 комбинированных занятий (ЛФК + массаж по 80 мин)</li>
+                        <li>Обучение безопасному перемещению и ходьбе</li>
+                        <li>Подбор домашнего комплекса упражнений</li>
+                    </ul>
+                </div>
+                <div class="price-box">
+                    <div class="price-old">78 000 ₽</div>
+                    <div class="price-main">68 000 ₽ <span class="discount-pill">-13%</span></div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="selectTariff('Вводный курс 7 дней — 68 000 ₽')">Заказать курс</button>
+                </div>
+            </div>
+
+            <div class="card" style="border: 2px solid var(--accent);">
+                <div>
+                    <span class="badge" style="margin-bottom: 10px;">Оптимальный выбор</span>
+                    <h3>Стандартный курс (14 дней)</h3>
+                    <p>Полноценный этап восстановления объёма движений, мышечной силы и опороспособности.</p>
+                    <ul>
+                        <li>Первичный + промежуточный врачебный контроль</li>
+                        <li>10 комбинированных занятий (ЛФК + массаж по 80 мин)</li>
+                        <li>Ежедневная видеосвязь с врачом-куратором</li>
+                        <li>Возможность аренды тренажёра (Artromot / вертикализатор)</li>
+                    </ul>
+                </div>
+                <div class="price-box">
+                    <div class="price-old">145 000 ₽</div>
+                    <div class="price-main">125 000 ₽ <span class="discount-pill">-14%</span></div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="selectTariff('Стандартный курс 14 дней — 125 000 ₽')">Заказать курс</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Основной курс (21 день)</h3>
+                    <p>Максимальный результат при сложных переломах, эндопротезировании и после инсульта.</p>
+                    <ul>
+                        <li>Первичный, промежуточный и итоговый осмотр врача</li>
+                        <li>15 комбинированных занятий (ЛФК + массаж по 80 мин)</li>
+                        <li>Индивидуальная корректировка нагрузки каждую неделю</li>
+                        <li>Приоритетная аренда реабилитационного оборудования</li>
+                    </ul>
+                </div>
+                <div class="price-box">
+                    <div class="price-old">215 000 ₽</div>
+                    <div class="price-main">175 000 ₽ <span class="discount-pill">-19%</span></div>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="selectTariff('Основной курс 21 день — 175 000 ₽')">Заказать курс</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="insoles">
+    <div class="container">
+        <div class="insoles-wrap">
+            <div>
+                <span class="badge">Ортезирование стопы на выезде</span>
+                <h2 style="font-size: 1.85rem; color: var(--primary-dark); margin-bottom: 14px; font-weight: 800;">Изготовление индивидуальных ортопедических стелек с выездом на дом</h2>
+                <p style="color: var(--text-dark); font-size: 1.02rem;">Правильная биомеханика стопы критически важна при восстановлении ходьбы после эндопротезирования суставов, переломов, инсульта и при болях в позвоночнике. Врач проводит диагностику опорно-двигательного аппарата и формует индивидуальные термопластичные стельки прямо у вас дома за один визит.</p>
+                <ul class="insoles-list">
+                    <li>Компенсация разницы длины ног после замены ТБС и колена</li>
+                    <li>Разгрузка стоп при пяточной шпоре, плоскостопии и натоптышах</li>
+                    <li>Стабилизация походки и снижение ударной нагрузки на позвоночник</li>
+                    <li>Индивидуальная термоформовка за 30–40 минут с учётом вашей обуви</li>
+                    <li>Повторная бесплатная коррекция по мере изменения стереотипа ходьбы</li>
+                    <li>Возможность заказа отдельно или в дополнение к курсу реабилитации</li>
+                </ul>
+            </div>
+            <div class="insoles-cta">
+                <div style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600;">Под ключ с выездом врача</div>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--primary-dark); margin: 8px 0;">9 500 ₽</div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Включает диагностику стопы, индивидуальную формовку пары стелек и рекомендации по обуви</p>
+                <button class="btn btn-primary" style="width: 100%;" onclick="selectTariff('Изготовление индивидуальных ортопедических стелек с выездом — 9 500 ₽')">Заказать изготовление стелек</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="reviews" class="section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Отзывы пациентов и их близких</h2>
+            <p>Реальные истории восстановления после операций и сосудистых катастроф под врачебным контролем.</p>
+        </div>
+        <div class="cards-3">
+            <div class="review-card">
+                <div>
+                    <div class="review-stars">★★★★★</div>
+                    <span class="review-tag">Эндопротезирование ТБС • Курс 21 день</span>
+                    <p class="review-text">«Маме 74 года, после замены тазобедренного сустава боялись начинать занятия сами, чтобы не допустить вывиха. Рустам Артурович приехал на следующий день после выписки, всё подробно объяснил с точки зрения хирургии, расписал программу, а Зорик Закарович проводил занятия по ЛФК и массажу. Через 3 недели мама уверенно ходит с тростью по квартире и выходит на прогулку.»</p>
+                </div>
+                <div class="review-author">
+                    <strong>Елена Соколова</strong>
+                    <span>Дочь пациентки • курс 21 день</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div>
+                    <div class="review-stars">★★★★★</div>
+                    <span class="review-tag">Реабилитация после инсульта • Курс 14 дней</span>
+                    <p class="review-text">«После ишемического инсульта у отца была сильная слабость в левой руке и ноге, не мог самостоятельно сидеть без опоры. Взяли стандартный курс на 14 дней с вертикализацией и массажем. Очень понравился системный подход: врач каждую неделю оценивал прогресс и корректировал нагрузку. Отец начал вставать у опоры и делать первые шаги с ходунками.»</p>
+                </div>
+                <div class="review-author">
+                    <strong>Дмитрий Кравцов</strong>
+                    <span>Сын пациента • курс 14 дней</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div>
+                    <div class="review-stars">★★★★★</div>
+                    <span class="review-tag">Операция на позвоночнике + стельки</span>
+                    <p class="review-text">«Обратился после удаления грыжи поясничного отдела, беспокоили спазмы мышц и перекос таза при ходьбе. Прошёл курс восстановительной гимнастики и массажа на дому, а Рустам Артурович прямо на визите изготовил индивидуальные ортопедические стельки. Боль ушла, походка выровнялась, вернулся к работе без дискомфорта.»</p>
+                </div>
+                <div class="review-author">
+                    <strong>Александр Мельников</strong>
+                    <span>Пациент • курс 14 дней + стельки</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="team">
+    <div class="container">
+        <div class="section-header">
+            <h2>Команда специалистов</h2>
+            <p>Работу ведёт тандем врача-реабилитолога с управленческим и хирургическим опытом и практикующего специалиста по ЛФК и массажу.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-header">
+                    <img src="data:image/jpeg;base64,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" alt="Темиров Рустам Артурович" class="team-photo">
+                    <div>
+                        <div class="team-role">Врач-куратор • Диагностика и программа лечения</div>
+                        <div class="team-name">Темиров Рустам Артурович</div>
+                    </div>
+                </div>
+                <ul class="team-list">
+                    <li><strong>Заведующий стационарным отделением реабилитации</strong> в Москве (опыт руководства отделением на 65 коек более 7 лет).</li>
+                    <li><strong>Общий врачебный стаж — 12 лет.</strong> Высшая квалификационная категория по лечебной физкультуре и спортивной медицине.</li>
+                    <li><strong>Базовое хирургическое образование</strong> (интернатура по хирургии, СЗГМУ им. И.И. Мечникова) — глубокое понимание послеоперационной анатомии и рисков.</li>
+                    <li>Специализация по физической и реабилитационной медицине (ФРМР), оценка по шкалам МКФ, владение методиками роботизированной механотерапии (Lokomat, Armeo).</li>
+                </ul>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header">
+                    <div class="team-avatar-placeholder">ОЗ</div>
+                    <div>
+                        <div class="team-role">Специалист выездной службы • ЛФК и массаж</div>
+                        <div class="team-name">Оганнесян Зорик Закарович</div>
+                    </div>
+                </div>
+                <ul class="team-list">
+                    <li><strong>Практикующий инструктор ЛФК и специалист по медицинскому массажу</strong> с опытом работы со сложными неврологическими и ортопедическими пациентами.</li>
+                    <li>Проведение комбинированных выездных сеансов на дому: лечебная гимнастика, разработка контрактур, постизометрическая релаксация и восстановительный массаж.</li>
+                    <li>Работа строго по индивидуальному врачебному протоколу с ежедневной фиксацией динамики объёма движений и переносимости нагрузки.</li>
+                    <li>Оперативный выезд на дом к пациентам в Москве и Московской области.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="calc" class="section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Калькулятор стоимости курса</h2>
+            <p>Выберите длительность программы и необходимость аренды оборудования или изготовления индивидуальных стелек.</p>
+        </div>
+        <div class="calc-box">
+            <div class="calc-row">
+                <div class="form-group">
+                    <label style="display:block; font-weight:600; margin-bottom:6px;">Количество комбинированных занятий (ЛФК + массаж)</label>
+                    <select id="calcSessions" onchange="updateCalc()">
+                        <option value="68000">5 занятий (Курс 7 дней + осмотр врача)</option>
+                        <option value="125000" selected>10 занятий (Курс 14 дней + 2 осмотра врача)</option>
+                        <option value="175000">15 занятий (Курс 21 день + 3 осмотра врача)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label style="display:block; font-weight:600; margin-bottom:6px;">Дополнительные опции</label>
+                    <select id="calcEquip" onchange="updateCalc()">
+                        <option value="0" selected>Без дополнительных опций</option>
+                        <option value="9500">Индивидуальные ортопедические стельки (+9 500 ₽)</option>
+                        <option value="18000">Аппарат разработки сустава Artromot (+18 000 ₽)</option>
+                        <option value="27500">Аппарат Artromot + индивидуальные стельки (+27 500 ₽)</option>
+                        <option value="22000">Вертикализатор / тренажёр для ходьбы (+22 000 ₽)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="calc-result">
+                <div>
+                    <div style="font-size:0.9rem; color:var(--text-muted);">Итоговая стоимость программы «под ключ»:</div>
+                    <div class="calc-total" id="calcTotal">125 000 ₽</div>
+                </div>
+                <button class="btn btn-primary" onclick="orderFromCalc()">Оформить заявку в Telegram</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-title">Служба выездной реабилитации</div>
+                <p>Персональные программы восстановления на дому в Москве и Московской области под кураторским контролем врача-реабилитолога.</p>
+            </div>
+            <div>
+                <div class="footer-title">Контакты для записи</div>
+                <p>Телефон / WhatsApp: <a href="tel:+79858164877" style="color:#fff; font-weight:700;">+7 (985) 816-48-77</a></p>
+                <p>Telegram: <a href="https://t.me/TemirovRust" target="_blank" style="color:#38bdf8; font-weight:700;">@TemirovRust</a></p>
+            </div>
+            <div>
+                <div class="footer-title">Формат работы</div>
+                <p>Выезд на дом в Москве и Московской области по предварительной записи.</p>
+            </div>
+        </div>
+        <div class="disclaimer-footer">
+            Информация на сайте носит ознакомительный характер и не является публичной офертой. Имеются противопоказания, необходима консультация специалиста. This is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes.
+        </div>
+    </div>
+</footer>
+
+<script>
+    function updateCalc() {
+        const base = parseInt(document.getElementById('calcSessions').value, 10);
+        const equip = parseInt(document.getElementById('calcEquip').value, 10);
+        const total = base + equip;
+        document.getElementById('calcTotal').innerText = total.toLocaleString('ru-RU') + ' ₽';
+    }
+
+    function openTelegramWithText(text) {
+        const url = 'https://t.me/TemirovRust?text=' + encodeURIComponent(text);
+        window.open(url, '_blank');
+    }
+
+    function sendToTelegram(e, formId) {
+        e.preventDefault();
+        const name = document.getElementById('heroName').value;
+        const phone = document.getElementById('heroPhone').value;
+        const address = document.getElementById('heroAddress').value || 'Не указан';
+        const problem = document.getElementById('heroProblem').value || 'Не указано';
+        const msg = `Здравствуйте, Рустам Артурович! Хочу записаться на первичный осмотр.\nИмя: ${name}\nТелефон: ${phone}\nРайон/город: ${address}\nСитуация: ${problem}`;
+        openTelegramWithText(msg);
+    }
+
+    function selectTariff(tariffName) {
+        const msg = `Здравствуйте, Рустам Артурович! Интересует услуга: ${tariffName}. Подскажите, пожалуйста, ближайшее время для выезда врача.`;
+        openTelegramWithText(msg);
+    }
+
+    function orderFromCalc() {
+        const selSessions = document.getElementById('calcSessions');
+        const selEquip = document.getElementById('calcEquip');
+        const total = document.getElementById('calcTotal').innerText;
+        const msg = `Здравствуйте, Рустам Артурович! Рассчитал курс на сайте:\nПрограмма: ${selSessions.options[selSessions.selectedIndex].text}\nДополнительно: ${selEquip.options[selEquip.selectedIndex].text}\nИтого: ${total}\nХочу обсудить детали выезда.`;
+        openTelegramWithText(msg);
+    }
+</script>
+
+</body>
+</html>
